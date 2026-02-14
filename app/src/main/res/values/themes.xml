@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Quiz" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+         <item name="colorPrimary">@color/lightblue</item>
+         <!-- Ensure the window background is set so splash screen isn't transparent/black initially -->
+         <item name="android:windowBackground">@drawable/background_orang</item>
+    </style>
+
+    <style name="Theme.Quiz" parent="Base.Theme.Quiz" />
+
+    <style name="Theme.Quiz.Splash" parent="Theme.Quiz">
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+</resources>

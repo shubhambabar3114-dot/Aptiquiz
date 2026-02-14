@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/question_number"
+    android:layout_width="40dp"
+    android:layout_height="40dp"
+    android:layout_margin="8dp"
+    android:background="@drawable/bg_question_palette_unanswered"
+    android:gravity="center"
+    android:text="1"
+    android:textColor="@android:color/black"
+    android:textSize="16sp"
+    android:textStyle="bold" />

@@ -1,0 +1,46 @@
+# Built application files
+*.apk
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+*/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log Files
+*.log
+
+# Keystore files
+*.jks
+*.keystore
+
+# External native build folder generated in .externalsNativeBuild
+.externalNativeBuild
+
+# Google Services file
+google-services.json
+
+# Android Studio folder
+.idea/
+
+# Gradle folder
+.gradle/
+
+# Build folder
+build/
+
+# Captures folder
+captures/
+
+# Folders with generated code
+*/build/generated/
+
+# Intellij
+*.iml

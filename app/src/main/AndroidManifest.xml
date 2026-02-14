@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- CAMERA Permission -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- OPTIONAL Camera feature
+         Setting required="false" prevents app crash on devices with no camera -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="upi" />
+        </intent>
+        <package android:name="com.google.android.apps.nbu.paisa.user" />
+        <package android:name="com.phonepe.app" />
+        <package android:name="net.one97.paytm" />
+        <package android:name="in.amazon.mShop.android.shopping" />
+        <package android:name="in.org.npci.upiapp" />
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/quizlogo2"
+        android:label="Quiz1"
+        android:roundIcon="@drawable/quizlogo2"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Quiz"
+        tools:targetApi="31">
+
+        <!-- Splash Screen Launcher Activity -->
+        <activity
+            android:name=".SplashScreenActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Quiz.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".RegistrationActivity" android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".SubCategoryActivity" android:exported="false" />
+        <activity android:name=".QuestionsActivity" android:exported="false" />
+        <activity android:name=".ScoreActivity" android:exported="false" />
+        <activity android:name=".LauncherActivity" android:exported="false" />
+        <activity android:name=".HistoryActivity" android:exported="false" />
+        <activity android:name=".PaymentActivity" android:exported="false" />
+        <activity android:name=".CameraActivity" android:exported="false" />
+
+    </application>
+
+</manifest>
